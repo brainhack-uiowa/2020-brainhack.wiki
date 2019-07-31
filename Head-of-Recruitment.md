@@ -11,6 +11,8 @@ As noted in the reference, we may wish to add questions about programming abilit
 
 ### Contact People to give Ignite Talks/Project Pitches
 
+This should be done at least a month before the event.
+
 [2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/3)
 
 Potential people to contact:
