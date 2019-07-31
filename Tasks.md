@@ -133,11 +133,12 @@ The University of Iowa BrainHack Committee
 
 An email should be sent 2 weeks out, 1 week out and the day before.
 
-The email should include expectations for the participants and provide resources for them to be maximally productive during the brainhack.
+The email should include expectations for the participants and provide resources for them to be maximally productive during the brainhack, as well as resources pointing to [code of conduct](http://www.brainhack.org/code-of-conduct.html).
 
 ## Head of Food
 
 [2019 Reference: Ordering](https://github.com/brainhack-uiowa/2019-brainhack/issues/11)
+
 [2019 Reference: Pickup](https://github.com/brainhack-uiowa/2019-brainhack/issues/23)
 
 ### Order food
@@ -153,3 +154,72 @@ Breakfast was about the right amount, but we had leftovers for lunch, and we had
 
 **All Purchases Should Be Tax Exempt** so make it clear that you are ordering for a university sponsored event (Jimmy John's you have to call to order, I ended up going there and ordering in person).
 
+## Head of Content
+
+### Create Slack/Mattermost channel
+
+This will be the main means of communication during the event and for questions about workshops. (work with head of recruitment to field questions).
+
+For 2019, we created the slack workspace `2019uibrainhack.slack.com` (ask james-kent@uiowa.edu for invite to see as reference).
+
+The brainhack community, however, has moved to [mattermost](https://mattermost.brainhack.org/signup_user_complete/?id=orpd9qqjb7gqpnwg5k1fdagrqa), so we may wish to switch over so participants can access the broader brainhack community.
+
+### Organize Pre Brainhack Workshops
+
+[2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/4)
+
+Working with the Head of Recruitment (to be able to place this information in the registration form), decide what will be covered before the brainhack, when, and where physical meet-ups will be (if there are office hours and or in-person workshops)
+
+### Curate/Find People to Administer Tutorials during brainhack
+
+[2019 Reference: Tutorials](https://github.com/brainhack-uiowa/2019-brainhack/issues/20) 
+
+[2018 Reference: Workshops from Organizations](https://github.com/brainhack-uiowa/uiowaBIDS/issues/7)
+
+At least one tutorial should be based off the [repronim (reproducible neuroimaging) teaching materials](http://www.repronim.org/teach.html)
+
+### Remind people/Setup Space for Unconference
+
+Unconferences are little talks given by participants about problems/topics that come up during the brainhack that someone could help provide more context for or talk about something they found interesting.
+Work with the Head of Logistics to make sure there is space for unconferences and **REMIND** people to sign up for unconference sessions with a google sheet or some type of sign up form that everyone can access.
+
+
+## Head of Logistics
+
+### Find Funding
+
+[2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/2)
+
+- Contact meghan-lawler@uiowa.edu to see if the INI will fund the brainhack.
+- [repronim](http://www.repronim.org/) may provide funding
+- [INCF](https://www.incf.org/resources/funding-support) may also provide funding support
+
+### Find Location of Brainhack
+
+We've been lucky to UI3 provide the space for 2018 and 2019, but I believe the biostatistics department will be taking ownership of the space so I am unsure of who to contact to see if the 5th floor of the College of Public will be available.
+
+### Select Date(s) For Brainhack
+
+[2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/1)
+
+Use [whenisgood](http://whenisgood.net/) to select dates.
+
+Contact previous registrants, the uiowa neuroimaging group, and hacky hour group to get an idea of what days work best for most people (sometime in July).
+
+### Make Schedule for brainhack
+
+[2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/5)
+
+Make a proposed schedule for the brainhack, in addition to the 2019 reference, you can use [this article to help you design a schedule](https://thewinnower.com/papers/5577-a-step-by-step-guide-for-organizing-open-collaborative-brainhack-events).
+
+Work with the Head of Content and Head of Food to make sure events flow smoothly.
+
+### Become Familiar with space
+
+- Determine where presentations/tutorials/unconferences will be held.
+- Decide where the open hacking areas will be.
+- Decide where the food will be brought in.
+- Decide where sign-in will be.
+- Find trash and recycling bins and place them in the space.
+- Find outlets and determine if supplemental power strips are needed.
+- Find out how to record presentations and tutorials.
