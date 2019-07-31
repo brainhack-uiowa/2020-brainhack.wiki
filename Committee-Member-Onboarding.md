@@ -21,3 +21,7 @@ If in doubt, just open a new issue and we will triage conversations to the appro
 ### How do I use markdown?
 
 github has [a great guide](https://guides.github.com/features/mastering-markdown/) showing how you can use markdown on github. 
+
+Feel free to get creative with gifs and emojis! :dancing_men: :dancing_women: 
+
+![image](https://media.giphy.com/media/Dw1m8lSxkXPZC/giphy.gif)
