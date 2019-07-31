@@ -216,6 +216,14 @@ Work with the Head of Content and Head of Food to make sure events flow smoothly
 
 ### Become Familiar with space
 
+[2019 Reference: power strips](https://github.com/brainhack-uiowa/2019-brainhack/issues/24)
+
+[2019 Reference: tables](https://github.com/brainhack-uiowa/2019-brainhack/issues/25)
+
+[2019 Reference: Attendance sheet](https://github.com/brainhack-uiowa/2019-brainhack/issues/21)
+
+[2019 Reference: trash/recycling](https://github.com/brainhack-uiowa/2019-brainhack/issues/26)
+
 - Determine where presentations/tutorials/unconferences will be held.
 - Decide where the open hacking areas will be.
 - Decide where the food will be brought in.
@@ -223,3 +231,27 @@ Work with the Head of Content and Head of Food to make sure events flow smoothly
 - Find trash and recycling bins and place them in the space.
 - Find outlets and determine if supplemental power strips are needed.
 - Find out how to record presentations and tutorials.
+- Create signs to direct people to the space
+- Know how to setup up and tear down the space
+- Create attendance sheet
+
+## Head of Misc
+
+### Create post brainhack survey
+
+[2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/31)
+
+create a qualtrics survey to get feedback on the execution of the event in order to improve.
+
+### Opening slides for Brainhack
+
+[2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/22)
+
+Create an opening speech for the brainhack with ice-breaker
+
+
+### Find photographer for event
+
+[2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/19)
+
+Find someone to take pictures of the committee and people at the event.
