@@ -12,8 +12,8 @@
     - Psychiatry (jatin-vaidya@uiowa.edu)
     - Computational Psychiatry (jacob-michaelson@uiowa.edu)
     - Neuroscience (megan-meyer@uiowa.edu)
-    - Informatics (andrea-flaherty@uiowa.edu) *This will likely change
-    - Graduate Women in Science (rachel-cole@uiowa.edu) *This will likely change
+    - Informatics (juanpablo-hourcade@uiowa.edu)
+    - Graduate Women in Science (kelle-nett@uiowa.edu)
     - Biomedical Engineering (bme@engineering.uiowa.edu)
     - Computer Science (sriram-pemmaraju@uiowa.edu)
     - Electrical Engineering (ece@engineering.uiowa.edu)
