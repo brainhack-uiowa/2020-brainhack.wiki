@@ -18,7 +18,7 @@
     - Computer Science (sriram-pemmaraju@uiowa.edu)
     - Electrical Engineering (ece@engineering.uiowa.edu)
     - Biomedical Sciences (jodi-graff@uiowa.edu)
-  - Example Email
+  - Example Email (2019)
     - > Hi Becky,
 \
 Could you pass the following announcement to the psychology email listserv for this opportunity?
@@ -33,7 +33,25 @@ Join us for a unique professional development experience to tackle data (managem
 Thanks!
 \
 James
-
+  - Example Email (2020)
+    - > Dear _____,
+\
+The UIowa Brainhack Committee would like to promote the following opportunities for members of your listserv.  Would you mind passing it along?
+\
+\
+(1) Learning Python: Ever wanted to learn Python for your work in science?  The UIowa Brainhack Committee will be providing links (provide link to our website with the links) to online resources and interactive weekly review sessions 3-5 pm on Zoom every Friday starting May 22-____. (Hacky Hour zoom ID = ______).  Contact James Kent (james-kent@uiowa.edu) for more information.
+\
+\
+(2) Neuromatch Academy 2020: An online school for Computational Neuroscience:  "Started by the team who created CoSMo summer school, CCN SS, Simons IBRO, and neuromatch conference, we announce a worldwide academy to train neuroscientists to learn computational tools, make connections to real world neuroscience problems, and promote networking with researchers.”
+\
+\
+Prerequisites: basic neuroscience, basic math, understanding of Python programming language
+Dates: July 13 - 31, 2020
+Deadline to sign up: May 7th
+\
+Thanks,
+\
+Gail  
 ### **Create an event on the uiowa events page**
 The url is `events.uiowa.edu` and you should see an option to "Add New Events"
 
