@@ -64,6 +64,8 @@ Ask the head of the social media committee (alejandra-gomez@uiowa.edu) to post a
 
 - [Example Post 2](https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FIowaNeuro%2Fposts%2F1368525279972836&width=500)
 
+- [2020 Facebook Post](https://www.facebook.com/IowaNeuro/posts/1638117189680309?__tn__=-R)
+
 ### **Create/Distribute Posters**
 
 - [2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/6)
