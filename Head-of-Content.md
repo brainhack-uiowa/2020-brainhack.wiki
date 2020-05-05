@@ -14,6 +14,8 @@ The brainhack community, however, has moved to [mattermost](https://mattermost.b
 
 Working with the Head of Recruitment (to be able to place this information in the registration form), decide what will be covered before the brainhack, when, and where physical meet-ups will be (if there are office hours and or in-person workshops)
 
+- special workshops from the ISRC will cost $100 for 1 hour, and $250 for 3 hours
+
 ### Curate/Find People to Administer Tutorials during brainhack
 
 [2019 Reference: Tutorials](https://github.com/brainhack-uiowa/2019-brainhack/issues/20) 
