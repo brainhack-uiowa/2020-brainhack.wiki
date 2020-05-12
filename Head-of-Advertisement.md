@@ -18,7 +18,8 @@
     - Computer Science (sriram-pemmaraju@uiowa.edu)
     - Electrical Engineering (ece@engineering.uiowa.edu)
     - Biomedical Sciences (jodi-graff@uiowa.edu)
-    - Library Data Services (brian-westra@uiowa.edu) 
+    - Library Data Services (brian-westra@uiowa.edu)
+    - Iowa Institute of Human Genetics (heather-fleming@uiowa.edu)
   - Example Email (2019)
     - > Hi Becky,
 \
