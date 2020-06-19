@@ -1,5 +1,9 @@
 ## Head of Misc
 
+### Be the scribe of meetings
+
+write down notes during committee meetings
+
 ### Create post brainhack survey
 
 [2019 Reference](https://github.com/brainhack-uiowa/2019-brainhack/issues/31)
